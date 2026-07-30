@@ -1,117 +1,110 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · Mezastar Buddy</title>
-  <meta name="description" content="Privacy policy for Mezastar Buddy, a fan-made companion app.">
-  <style>
-    :root {
-      --ink: #17130b;
-      --muted: #5f5a48;
-      --paper: #fffdf5;
-      --band: #fbc01f;
-      --line: #17130b;
-      --link: #2c66b0;
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      font-size: 17px;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 72px; }
-    header.brand {
-      border-bottom: 3px solid var(--line);
-      background: var(--band);
-      margin-bottom: 28px;
-    }
-    header.brand .inner { max-width: 720px; margin: 0 auto; padding: 22px 20px; }
-    header.brand .app {
-      font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
-      font-size: 15px; color: var(--ink);
-    }
-    header.brand h1 {
-      margin: 4px 0 0; font-size: clamp(26px, 5vw, 34px); line-height: 1.1;
-      font-weight: 800; letter-spacing: -.01em;
-    }
-    .eff { color: var(--muted); font-size: 14px; margin: 6px 0 0; }
-    h2 {
-      font-size: 20px; margin: 34px 0 8px; padding-bottom: 6px;
-      border-bottom: 2px solid rgba(23,19,11,.14);
-    }
-    p { margin: 12px 0; }
-    ul { margin: 12px 0; padding-left: 22px; }
-    li { margin: 8px 0; }
-    a { color: var(--link); }
-    .lead { color: var(--muted); }
-    footer {
-      margin-top: 40px; padding-top: 16px; border-top: 2px solid rgba(23,19,11,.14);
-      color: var(--muted); font-size: 14px;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root { --ink: #f2ede0; --muted: #b3ab97; --paper: #16130d; --link: #7db0f0; }
-      h2 { border-bottom-color: rgba(242,237,224,.16); }
-      footer { border-top-color: rgba(242,237,224,.16); }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Mezastar Buddy</title>
+<meta name="description" content="Privacy policy for Mezastar Buddy, a fan-made companion app.">
+<style>
+  :root{
+    --paper:#F6ECD2; --paper2:#FCF7E9; --ink:#17130B; --muted:#6C6450;
+    --line:#17130B; --yellow:#FBC01F; --pink:#FF6B9D; --link:#2C66B0;
+    --disp:"Arial Black","Helvetica Neue",Helvetica,Arial,sans-serif;
+    --body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"Cascadia Mono","Consolas","SF Mono",Menlo,monospace;
+    --dot:rgba(23,19,11,.16);
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0; color:var(--ink); font-family:var(--body); line-height:1.7; font-size:17px;
+    background:radial-gradient(var(--dot) 1.4px,transparent 1.6px) 0 0/20px 20px,var(--paper);
+    background-attachment:fixed;
+  }
+  .page{max-width:760px; margin:0 auto; padding:clamp(18px,4vw,44px) clamp(14px,4vw,28px) 80px;}
+  .doc{border:2px solid var(--line); box-shadow:6px 6px 0 var(--line); background:var(--paper2);}
+  .band{background:var(--yellow); border-bottom:2px solid var(--line); padding:clamp(20px,4vw,30px) clamp(18px,4vw,32px);}
+  /* The band is always yellow, so its text is pinned dark in BOTH themes
+     (using theme vars here made it flip to near-white on yellow in dark mode). */
+  .eyebrow{font-family:var(--mono); font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:#17130B; margin:0; opacity:.72;}
+  h1{font-family:var(--disp); font-weight:900; text-transform:uppercase; letter-spacing:-.01em; line-height:1; font-size:clamp(28px,7vw,44px); margin:8px 0 10px; color:#17130B;}
+  .eff{display:inline-block; font-family:var(--mono); font-size:12px; background:#17130B; color:#FBC01F; padding:4px 9px;}
+  .content{padding:clamp(20px,4vw,34px) clamp(18px,4vw,32px);}
+  .lead{font-size:18px; color:var(--ink); margin:0 0 8px;}
+  h2{font-family:var(--disp); font-weight:900; text-transform:uppercase; letter-spacing:.01em; font-size:17px; margin:30px 0 6px; padding-bottom:6px; border-bottom:2px solid var(--line);}
+  p{margin:12px 0; max-width:65ch;}
+  a{color:var(--link); font-weight:700; text-underline-offset:2px;}
+  ul{list-style:none; margin:14px 0; padding:0;}
+  li{position:relative; padding:6px 0 6px 26px; max-width:64ch;}
+  li::before{content:""; position:absolute; left:2px; top:14px; width:10px; height:10px; background:var(--yellow); border:2px solid var(--line);}
+  li strong{font-weight:800;}
+  .disclaimer{margin-top:30px; border:2px solid var(--line); background:var(--paper); padding:14px 16px; font-size:14px; color:var(--muted);}
+  .disclaimer .tag{display:inline-block; font-family:var(--mono); font-size:10px; letter-spacing:.14em; text-transform:uppercase; background:var(--ink); color:var(--paper); padding:2px 7px; margin-bottom:8px;}
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#141109; --paper2:#1b170d; --ink:#F2EDE0; --muted:#b3ab97; --line:#000; --link:#7db0f0; --dot:rgba(242,237,224,.10); }
+    .doc{box-shadow:6px 6px 0 #000; border-color:#3a3320;}
+    .band{border-bottom-color:#000;}
+    h2{border-bottom-color:rgba(242,237,224,.3);}
+    li::before{border-color:#000;}
+    .disclaimer{border-color:#3a3320;}
+  }
+</style>
 </head>
 <body>
-  <header class="brand">
-    <div class="inner">
-      <div class="app">Mezastar Buddy</div>
+<div class="page">
+  <article class="doc">
+    <div class="band">
+      <p class="eyebrow">Mezastar Buddy</p>
       <h1>Privacy Policy</h1>
-      <p class="eff">Effective date: 09 July 2026</p>
+      <span class="eff">Effective date: 09 July 2026</span>
     </div>
-  </header>
 
-  <main class="wrap">
-    <p class="lead">Mezastar Buddy (&ldquo;the app&rdquo;) is a fan-made companion app. This policy explains what information the app does and does not handle. In plain terms: the app has no account, keeps your data on your device, and includes no ads or analytics.</p>
+    <div class="content">
+      <p class="lead">Mezastar Buddy (&ldquo;the app&rdquo;) is a fan-made companion app. This policy explains what information the app does and does not handle. In plain terms: the app has no account, keeps your data on your device, and includes no ads or analytics.</p>
 
-    <h2>Who we are</h2>
-    <p>Mezastar Buddy is developed by Billy. For any questions about this policy, contact <a href="mailto:sirlockhome.dev@gmail.com">sirlockhome.dev@gmail.com</a>.</p>
+      <h2>Who we are</h2>
+      <p>Mezastar Buddy is developed by Billy. For any questions about this policy, contact <a href="mailto:sirlockhome.dev@gmail.com">sirlockhome.dev@gmail.com</a>.</p>
 
-    <h2>Information we collect</h2>
-    <p>We do not collect, store, or transmit your personal information. The app has no user accounts and no sign-in.</p>
-    <p>All the data you create in the app, including your tag collection, your saved trainer IDs, and your settings, is stored only on your own device. We have no server, and that data is never sent to us or to anyone else. Uninstalling the app, or using &ldquo;Reset collection&rdquo; in Settings, removes it.</p>
+      <h2>Information we collect</h2>
+      <p>We do not collect, store, or transmit your personal information. The app has no user accounts and no sign-in.</p>
+      <p>All the data you create in the app, including your tag collection, your saved trainer IDs, and your settings, is stored only on your own device. We have no server, and that data is never sent to us or to anyone else. Uninstalling the app, or using &ldquo;Reset collection&rdquo; in Settings, removes it.</p>
 
-    <h2>Device permissions</h2>
-    <p>The app asks for the following permissions, used only for the features described:</p>
-    <ul>
-      <li><strong>Location:</strong> used only to show your position on the Locations map and to help you find nearby spots. Your location is used on the device to display the map and is not stored by us or sent to us.</li>
-      <li><strong>Camera:</strong> used only to scan QR codes and to pick an image for scanning. Images are processed on the device.</li>
-      <li><strong>Microphone:</strong> used only by the Identify feature to recognize a cry. The audio is processed on the device in real time. It is not recorded, stored, or transmitted.</li>
-    </ul>
-    <p>You can grant or revoke these permissions at any time in your device settings.</p>
+      <h2>Device permissions</h2>
+      <p>The app asks for the following permissions, used only for the features described:</p>
+      <ul>
+        <li><strong>Location:</strong> used only to show your position on the Locations map and to help you find nearby spots. Your location is used on the device to display the map and is not stored by us or sent to us.</li>
+        <li><strong>Camera:</strong> used only to scan QR codes and to pick an image for scanning. Images are processed on the device.</li>
+        <li><strong>Microphone:</strong> used only by the Identify feature to recognize a cry. The audio is processed on the device in real time. It is not recorded, stored, or transmitted.</li>
+      </ul>
+      <p>You can grant or revoke these permissions at any time in your device settings.</p>
 
-    <h2>Third-party services</h2>
-    <p>Some features connect to third-party services as part of normal internet use. When they do, those services may receive your device&rsquo;s IP address and the request itself:</p>
-    <ul>
-      <li><strong>OpenStreetMap:</strong> the Locations map loads map tiles from OpenStreetMap. When you view the map, tile requests, including the map area you are viewing and your IP address, are sent to OpenStreetMap.</li>
-      <li><strong>Google Maps:</strong> if you open directions to a venue, the app opens Google Maps in your browser with that venue&rsquo;s coordinates.</li>
-      <li><strong>Google Forms:</strong> if you choose to send feedback, the app opens a Google Form in your browser. Anything you type into that form is submitted to Google Forms.</li>
-    </ul>
-    <p>The app does not use advertising or analytics services.</p>
+      <h2>Third-party services</h2>
+      <p>Some features connect to third-party services as part of normal internet use. When they do, those services may receive your device&rsquo;s IP address and the request itself:</p>
+      <ul>
+        <li><strong>OpenStreetMap:</strong> the Locations map loads map tiles from OpenStreetMap. When you view the map, tile requests, including the map area you are viewing and your IP address, are sent to OpenStreetMap.</li>
+        <li><strong>Google Maps:</strong> if you open directions to a venue, the app opens Google Maps in your browser with that venue&rsquo;s coordinates.</li>
+        <li><strong>Google Forms:</strong> if you choose to send feedback, the app opens a Google Form in your browser. Anything you type into that form is submitted to Google Forms.</li>
+      </ul>
+      <p>The app does not use advertising or analytics services.</p>
 
-    <h2>Children&rsquo;s privacy</h2>
-    <p>The app does not knowingly collect personal information from anyone, including children. Because it collects no personal data and has no account, there is nothing for a child or parent to manage or request removal of beyond the local data described above.</p>
+      <h2>Children&rsquo;s privacy</h2>
+      <p>The app does not knowingly collect personal information from anyone, including children. Because it collects no personal data and has no account, there is nothing for a child or parent to manage or request removal of beyond the local data described above.</p>
 
-    <h2>Data retention and deletion</h2>
-    <p>Because your data lives only on your device, you control it entirely. Uninstall the app or use &ldquo;Reset collection&rdquo; in Settings to delete it. We hold no copy.</p>
+      <h2>Data retention and deletion</h2>
+      <p>Because your data lives only on your device, you control it entirely. Uninstall the app or use &ldquo;Reset collection&rdquo; in Settings to delete it. We hold no copy.</p>
 
-    <h2>Changes to this policy</h2>
-    <p>If this policy changes, we will update this page and the effective date above.</p>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, we will update this page and the effective date above.</p>
 
-    <h2>Contact</h2>
-    <p><a href="mailto:sirlockhome.dev@gmail.com">sirlockhome.dev@gmail.com</a></p>
+      <h2>Contact</h2>
+      <p><a href="mailto:sirlockhome.dev@gmail.com">sirlockhome.dev@gmail.com</a></p>
 
-    <footer>
-      Mezastar Buddy is a fan-made companion app. It is not affiliated with, endorsed by, or sponsored by Nintendo, The Pokemon Company, or Takara Tomy. &ldquo;Pokemon&rdquo; and &ldquo;MEZASTAR&rdquo; are trademarks of their respective owners.
-    </footer>
-  </main>
+      <div class="disclaimer">
+        <span class="tag">Not affiliated</span><br>
+        Mezastar Buddy is a fan-made companion app. It is not affiliated with, endorsed by, or sponsored by Nintendo, The Pokemon Company, or Takara Tomy. &ldquo;Pokemon&rdquo; and &ldquo;MEZASTAR&rdquo; are trademarks of their respective owners.
+      </div>
+    </div>
+  </article>
+</div>
 </body>
 </html>
